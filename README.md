@@ -9,3 +9,8 @@ Entry for https://make.fun/bounty/u-namduong-dev1809-mom-just-learned-to-text-th
 Referral: https://make.fun/r/azvxp61m
 
 main.py writes the entry text to /output/entry.txt.
+
+Mom discovers voice typing and accidentally records her aside to Harold.
+Her concern about whether her son is eating becomes the opening move in a
+request for $600 bail money. The joke relies on that final reveal and the
+phone recording words she intended only for the person beside her.
